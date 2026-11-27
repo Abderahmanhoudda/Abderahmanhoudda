@@ -62,7 +62,7 @@ I'm currently expanding into **AI & Machine Learning** (see [Learning Journey](#
 
 ---
 
-## Featured Project
+## Featured Projects
 
 ### TaskFlow — Full-Stack Task Management
 
@@ -95,6 +95,38 @@ A complete task-management application — designed, built, and tested end to en
 </p>
 
 → **[github.com/Abderahmanhoudda/TaskFlow](https://github.com/Abderahmanhoudda/TaskFlow)** — full README, API documentation, setup guide, and 10 screenshots.
+
+---
+
+### ShopSphere — Full-Stack E-Commerce Platform
+
+![React 19](https://img.shields.io/badge/React%2019-1E293B?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=4C9AFF)
+![Vite](https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=8B7BFF)
+![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=flat-square&logo=sqlite&logoColor=64B5F6)
+
+A complete demo e-commerce storefront — product discovery, authentication, a persistent cart and wishlist, and a role-protected admin dashboard, all backed by a tested REST API.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/ShopSphere/main/screenshots/01-homepage.png" alt="ShopSphere homepage with featured products and categories" width="760" />
+</p>
+
+- **Authentication** — registration, login, JWT sessions, bcrypt password hashing, and protected customer/admin routes.
+- **Product catalog** — search, category and price filters, sorting, stock indicators, and product detail pages.
+- **Cart & wishlist** — persistent cart with stock validation, plus a saved wishlist for signed-in shoppers.
+- **Demo checkout** — clearly labelled demo flow; no card details are collected and no real payment is processed.
+- **Orders** — transactional order creation, stock updates, order history, and order detail views.
+- **Admin dashboard** — product, category, inventory, and order management with backend-enforced permissions.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/ShopSphere/main/screenshots/03-product-details.png" alt="ShopSphere product detail page" width="370" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/ShopSphere/main/screenshots/05-checkout.png" alt="ShopSphere demo checkout page" width="370" />
+</p>
+
+→ **[github.com/Abderahmanhoudda/ShopSphere](https://github.com/Abderahmanhoudda/ShopSphere)** — full README, API documentation, setup guide, and 14 screenshots.
 
 ---
 
