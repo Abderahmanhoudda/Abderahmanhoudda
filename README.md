@@ -130,6 +130,38 @@ A complete demo e-commerce storefront — product discovery, authentication, a p
 
 ---
 
+### ML Insights — Machine Learning & Data Analysis
+
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=F7C43A)
+![pandas](https://img.shields.io/badge/pandas-1E293B?style=flat-square&logo=pandas&logoColor=150852)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1E293B?style=flat-square&logo=scikit-learn&logoColor=F7931E)
+![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![pytest](https://img.shields.io/badge/pytest-1E293B?style=flat-square&logo=pytest&logoColor=3A9E5B)
+![Jupyter](https://img.shields.io/badge/Jupyter-1E293B?style=flat-square&logo=jupyter&logoColor=F37626)
+
+A reproducible classification project built on the UCI Bank Marketing dataset — exploratory analysis, leakage-safe pipelines, model comparison, explainable evaluation, and a Streamlit dashboard driven by actual saved results.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/ML-Insights/main/screenshots/01-overview.png" alt="ML Insights dashboard overview with computed KPIs" width="760" />
+</p>
+
+- **Real dataset** — 45,211 rows from UCI Bank Marketing (CC BY 4.0); `duration` is removed because it is only known after a call ends.
+- **Leakage-safe modelling** — stratified 80/20 split and sklearn pipelines for imputation, encoding and scaling; Logistic Regression, Decision Tree and Random Forest are compared.
+- **Honest evaluation** — accuracy, precision, recall, F1, ROC-AUC, confusion matrix and ROC curve; Random Forest reaches **ROC-AUC 0.800** on the held-out test set.
+- **Why accuracy is not enough** — the majority-class baseline scores **0.883 accuracy** but finds no subscribers, so model choice is driven by ROC-AUC and recall.
+- **Interpretation & UI** — permutation importance, an executed EDA notebook, and a Streamlit dashboard with validated prediction inputs and clear limitations.
+- **Quality checks** — 16 pytest tests and ruff static checks pass.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/ML-Insights/main/screenshots/02-models.png" alt="ML Insights model comparison table" width="370" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/ML-Insights/main/screenshots/04-evaluation.png" alt="ML Insights evaluation with confusion matrix and ROC curve" width="370" />
+</p>
+
+→ **[github.com/Abderahmanhoudda/ML-Insights](https://github.com/Abderahmanhoudda/ML-Insights)** — full README, dataset attribution, executed notebook, reproducible training, and dashboard screenshots.
+
+---
+
 ## Learning Journey
 
 I'm currently deepening my skills in **Python** and building my foundations in **Artificial Intelligence**, **Machine Learning**, and **Data Analysis**.
