@@ -182,13 +182,14 @@ A responsive personal portfolio built with React, TypeScript and Vite. It presen
 - **Quality checks** — 6 Vitest tests, 5 Playwright journeys, axe-core with zero WCAG A/AA violations, and no console errors.
 - **Design** — distinct midnight editorial identity with reusable tokens, reduced-motion support, and responsive layouts at 1440, 768 and 375 pixels.
 
-→ **[github.com/Abderahmanhoudda/Portfolio-Website](https://github.com/Abderahmanhoudda/Portfolio-Website)** — full README, design system, setup guide, and genuine screenshots.
+→ **[github.com/Abderahmanhoudda/Portfolio-Website](https://github.com/Abderahmanhoudda/Portfolio-Website)** — full README, design system, setup guide, and genuine screenshots.<br>
+→ **[Live portfolio](https://portfolio-website-five-blush-74.vercel.app)** — deployed on Vercel Hobby from `main`.
 
 ---
 
 ## Learning Journey
 
-I'm currently deepening my skills in **Python** and building my foundations in **Artificial Intelligence**, **Machine Learning**, and **Data Analysis**.
+I apply **Python**, pandas, scikit-learn and practical NLP in projects such as ML Insights and SmartCV AI, while continuing to deepen my foundations in **Artificial Intelligence** and **Machine Learning**.
 
 My goal is straightforward: become a developer who can ship reliable full-stack products *and* understand the data and models that make them smarter. I study core concepts, work through hands-on practice, and keep documenting what I learn along the way.
 
@@ -198,3 +199,4 @@ My goal is straightforward: become a developer who can ship reliable full-stack 
 
 - **GitHub** — [github.com/Abderahmanhoudda](https://github.com/Abderahmanhoudda)
 - **LinkedIn** — [Abde-Rahman Houdda](https://www.linkedin.com/in/abde-rahman-houdda)
+- **Portfolio** — [portfolio-website-five-blush-74.vercel.app](https://portfolio-website-five-blush-74.vercel.app)
