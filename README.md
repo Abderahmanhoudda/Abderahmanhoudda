@@ -162,6 +162,30 @@ A reproducible classification project built on the UCI Bank Marketing dataset �
 
 ---
 
+### Portfolio Website — Developer Portfolio
+
+![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=4C9AFF)
+![Vite](https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=8B7BFF)
+![CSS](https://img.shields.io/badge/CSS-1E293B?style=flat-square&logo=css3&logoColor=4C9BE8)
+![Playwright](https://img.shields.io/badge/Playwright-1E293B?style=flat-square&logo=playwright&logoColor=43D376)
+![axe-core](https://img.shields.io/badge/axe--core-1E293B?style=flat-square&logo=accessibilityinsights&logoColor=7B68EE)
+
+A responsive personal portfolio built with React, TypeScript and Vite. It presents verified skills, four real projects, a documented learning journey, and direct social contact links — without invented experience or demo claims.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abderahmanhoudda/Portfolio-Website/main/screenshots/01-desktop.png" alt="Portfolio website desktop view" width="760" />
+</p>
+
+- **Sections** — accessible navigation, hero, about, grouped skills, four project cards, learning journey, contact links, and footer.
+- **Projects** — TaskFlow, ShopSphere, SmartCV AI (clearly local/unpublished) and ML Insights, each with accurate status and links.
+- **Quality checks** — 6 Vitest tests, 5 Playwright journeys, axe-core with zero WCAG A/AA violations, and no console errors.
+- **Design** — distinct midnight editorial identity with reusable tokens, reduced-motion support, and responsive layouts at 1440, 768 and 375 pixels.
+
+→ **[github.com/Abderahmanhoudda/Portfolio-Website](https://github.com/Abderahmanhoudda/Portfolio-Website)** — full README, design system, setup guide, and genuine screenshots.
+
+---
+
 ## Learning Journey
 
 I'm currently deepening my skills in **Python** and building my foundations in **Artificial Intelligence**, **Machine Learning**, and **Data Analysis**.
